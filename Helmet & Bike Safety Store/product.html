@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phantom R1 Carbon | RideSafe</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <!-- Main Styles -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="dark-mode page-product">
+
+    <!-- Navbar (Same as index) -->
+    <header class="navbar glass-nav scrolled">
+        <div class="logo">
+            <a href="index.html">RIDE<span>SAFE</span></a>
+        </div>
+        <nav class="nav-links">
+            <a href="index.html#helmets">Helmets</a>
+            <a href="index.html#gear">Safety Gear</a>
+            <a href="index.html#technology">Technology</a>
+            <a href="index.html#stories">Rider Stories</a>
+        </nav>
+        <div class="nav-actions">
+            <!-- Theme Toggle -->
+            <button id="theme-toggle" aria-label="Toggle Theme">
+                <i class="fas fa-sun"></i>
+            </button>
+            <button class="cart-btn" aria-label="Cart">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-count">0</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Product Detail Section -->
+    <section class="product-detail-section container">
+        
+        <!-- Interactive 360 Viewer on Left -->
+        <div class="product-gallery">
+            <div id="threejs-container" class="viewer-canvas product-page-canvas">
+                <div class="loading-overlay" id="viewer-loading">
+                    <div class="spinner"></div>
+                    <span>Loading High-Res 3D Model...</span>
+                </div>
+            </div>
+            
+            <div class="thumbnail-list">
+                <div class="thumb active"><img src="assets/helmet_black.png" alt="Angle 1"></div>
+                <div class="thumb"><img src="assets/helmet_black.png" alt="Angle 2" style="transform: scaleX(-1)"></div>
+                <div class="thumb"><img src="assets/helmet_black.png" alt="Angle 3" style="transform: rotate(15deg)"></div>
+                <div class="thumb"><div class="video-icon"><i class="fas fa-play"></i></div></div>
+            </div>
+            <p class="viewer-hint"><i class="fas fa-hand-pointer"></i> Drag to rotate 360° | Zoom enabled</p>
+        </div>
+
+        <!-- Product Info on Right -->
+        <div class="product-info-panel">
+            <div class="breadcrumbs">
+                <a href="index.html">Home</a> / <a href="index.html#helmets">Racing Helmets</a> / <span>Phantom R1</span>
+            </div>
+            
+            <div class="product-title-row">
+                <h1 class="product-title">Phantom R1 Carbon</h1>
+                <div class="product-price">$599.00</div>
+            </div>
+            
+            <div class="product-meta">
+                <div class="rating">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    <span>4.9 (128 Reviews)</span>
+                </div>
+                <div class="stock-status">In Stock</div>
+            </div>
+            
+            <p class="product-description">
+                The pinnacle of aerodynamic performance and comprehensive impact protection. Built from aerospace-grade carbon fiber with our patented multi-layer shock dispersion system. Integrated Bluetooth HUD gives you vital telemetry without taking your eyes off the road.
+            </p>
+
+            <div class="product-options">
+                <!-- Color Selector -->
+                <div class="option-group">
+                    <h4>Color: <span>Matte Stealth Black</span></h4>
+                    <div class="color-options">
+                        <div class="color-swatch active" style="background:#111;"></div>
+                        <div class="color-swatch" style="background:#eee;"></div>
+                        <div class="color-swatch" style="background:#ff2a2a;"></div>
+                        <div class="color-swatch" style="background:#00f0ff;"></div>
+                    </div>
+                </div>
+
+                <!-- Size Selector -->
+                <div class="option-group">
+                    <div class="size-header">
+                        <h4>Size</h4>
+                        <a href="#" class="size-guide">Size Guide</a>
+                    </div>
+                    <div class="size-options">
+                        <div class="size-btn">S</div>
+                        <div class="size-btn active">M</div>
+                        <div class="size-btn">L</div>
+                        <div class="size-btn">XL</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="product-actions">
+                <div class="quantity-selector">
+                    <button class="qty-btn">-</button>
+                    <input type="number" value="1" min="1" max="10" readonly>
+                    <button class="qty-btn">+</button>
+                </div>
+                <button class="btn btn-primary btn-full"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                <button class="btn glass-btn btn-wishlist"><i class="far fa-heart"></i></button>
+            </div>
+            <button class="btn btn-secondary btn-full buy-now">Buy It Now</button>
+
+            <!-- Key Features Expandable -->
+            <div class="product-accordion">
+                <div class="accordion-item active">
+                    <div class="accordion-header">
+                        <h4>Specs & Features</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <ul>
+                            <li><strong>Shell:</strong> Aerospace-grade 6K Carbon Fiber</li>
+                            <li><strong>Weight:</strong> 1,250g (Size M)</li>
+                            <li><strong>Ventilation:</strong> 6 intake vents, 4 exhaust ports</li>
+                            <li><strong>Visor:</strong> Anti-fog, scratch-resistant, UV400 transition lens</li>
+                            <li><strong>Safety:</strong> ECE 22.06 & DOT Certified</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        <h4>Shipping & Returns</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <p>Free express shipping worldwide on orders over $200. 30-day hassle-free returns if the helmet doesn't fit perfectly.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Detailed Features Layout -->
+    <section class="deep-dive-section bg-alt">
+        <div class="container text-center reveal-on-scroll">
+            <h2>Next-Generation Protection</h2>
+            <p>Engineered for the demands of the modern rider.</p>
+        </div>
+        
+        <div class="feature-layout container mt-5">
+            <div class="feature-img reveal-on-scroll slide-right">
+                <img src="assets/helmet_black.png" alt="Aerodynamic design" class="glow-img">
+            </div>
+            <div class="feature-text reveal-on-scroll slide-left">
+                <h3>Wind-Tunnel Tested Aerodynamics</h3>
+                <p>Every curve of the Phantom R1 is engineered to reduce drag and minimize neck fatigue at high speeds. The rear spoiler stabilizes the helmet, making wind noise a thing of the past.</p>
+                <ul class="feature-list">
+                    <li><i class="fas fa-check-circle accent-text"></i> 14% less drag than previous models</li>
+                    <li><i class="fas fa-check-circle accent-text"></i> Integrated rear spoiler</li>
+                    <li><i class="fas fa-check-circle accent-text"></i> Active noise cancellation pads</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <h2>RIDE<span>SAFE</span></h2>
+                <p>Next-generation riding gear for the safety-conscious enthusiast.</p>
+            </div>
+            <div class="footer-bottom" style="border:none; padding-top:10px;">
+                <p>&copy; 2026 RideSafe Store. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+    
+    <script src="js/main.js"></script>
+    <script src="js/three-viewer.js"></script>
+    <script>
+        // Additional page-specific JS
+        document.addEventListener('DOMContentLoaded', () => {
+            // Options selections
+            document.querySelectorAll('.color-swatch').forEach(el => {
+                el.addEventListener('click', (e) => {
+                    document.querySelectorAll('.color-swatch').forEach(s => s.classList.remove('active'));
+                    e.target.classList.add('active');
+                });
+            });
+            document.querySelectorAll('.size-btn').forEach(el => {
+                el.addEventListener('click', (e) => {
+                    document.querySelectorAll('.size-btn').forEach(s => s.classList.remove('active'));
+                    e.target.classList.add('active');
+                });
+            });
+            
+            // Accordion
+            document.querySelectorAll('.accordion-header').forEach(el => {
+                el.addEventListener('click', () => {
+                    const parent = el.parentElement;
+                    parent.classList.toggle('active');
+                });
+            });
+        });
+    </script>
+</body>
+</html>

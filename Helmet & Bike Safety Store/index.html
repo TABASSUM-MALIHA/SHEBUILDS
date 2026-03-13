@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RideSafe | Next-Gen Helmet & Bike Safety Store</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <!-- Main Styles -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="dark-mode">
+
+    <!-- Navbar -->
+    <header class="navbar glass-nav">
+        <div class="logo">
+            <a href="index.html">RIDE<span>SAFE</span></a>
+        </div>
+        <nav class="nav-links">
+            <a href="#helmets">Helmets</a>
+            <a href="#gear">Safety Gear</a>
+            <a href="#technology">Technology</a>
+            <a href="#stories">Rider Stories</a>
+        </nav>
+        <div class="nav-actions">
+            <!-- Theme Toggle -->
+            <button id="theme-toggle" aria-label="Toggle Theme">
+                <i class="fas fa-sun"></i> <!-- Sun icon will switch to moon in JS -->
+            </button>
+            <button class="cart-btn" aria-label="Cart">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-count">0</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <!-- Hero background image overlay -->
+        <div class="hero-bg" style="background-image: url('assets/hero_bg.png');"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="fade-up">Ride Smarter. <br><span class="accent-text">Ride Safer.</span></h1>
+            <p class="fade-up delay-1">Premium helmets and safety gear engineered for the modern rider. Discover immersive protection with our next-gen products.</p>
+            <div class="hero-buttons fade-up delay-2">
+                <a href="#helmets" class="btn btn-primary">Shop Helmets</a>
+                <a href="#gear" class="btn btn-secondary glass-btn">Explore Safety Gear</a>
+            </div>
+        </div>
+        <!-- Scroll indicator -->
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Storytelling Section -->
+    <section id="stories" class="story-section parallax-section">
+        <div class="container">
+            <div class="story-content reveal-on-scroll">
+                <h2>Why Helmets Save Lives</h2>
+                <p>Every second counts on the road. Our advanced multi-layer impact protection system absorbs and redirects energy upon impact, giving you the critical milliseconds that matter most.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="story-section reverse parallax-section">
+        <div class="container">
+            <div class="story-content reveal-on-scroll">
+                <h2>Smart Helmet Technology</h2>
+                <p>Stay connected and aware. Built-in Bluetooth, rear-view sensors, and heads-up displays integrate seamlessly into an aerodynamic shell, bringing the future of riding to today.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section id="helmets" class="products-section container">
+        <div class="section-header reveal-on-scroll">
+            <h2>Featured Helmets</h2>
+            <p>Explore our top-tier selection engineered for performance and safety.</p>
+        </div>
+        <div class="product-grid">
+            <!-- Product Card 1 -->
+            <div class="product-card reveal-on-scroll">
+                <div class="product-image">
+                    <img src="assets/helmet_black.png" alt="Phantom R1">
+                    <button class="quick-view-btn">Quick View</button>
+                </div>
+                <div class="product-info">
+                    <span class="category">Racing Helmets</span>
+                    <h3>Phantom R1 Carbon</h3>
+                    <div class="rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        <span>(128)</span>
+                    </div>
+                    <div class="product-bottom">
+                        <span class="price">$599.00</span>
+                        <a href="product.html" class="buy-btn"><i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 2 -->
+            <div class="product-card reveal-on-scroll delay-1">
+                <div class="product-image">
+                    <img src="assets/helmet_white.png" alt="Aero City">
+                    <button class="quick-view-btn">Quick View</button>
+                </div>
+                <div class="product-info">
+                    <span class="category">Urban Helmets</span>
+                    <h3>Aero City Connect</h3>
+                    <div class="rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                        <span>(94)</span>
+                    </div>
+                    <div class="product-bottom">
+                        <span class="price">$249.00</span>
+                        <a href="product.html" class="buy-btn"><i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 360 Viewer Section -->
+    <section class="viewer-section">
+        <div class="viewer-container">
+            <div class="viewer-text reveal-on-scroll">
+                <h2>Interactive 360° Experience</h2>
+                <p>Drag to rotate. See every angle of our flagship helmet with realistic lighting reflections.</p>
+            </div>
+            <div id="threejs-container" class="viewer-canvas">
+                <!-- Three.js Canvas will be injected here -->
+                <div class="loading-overlay" id="viewer-loading">
+                    <div class="spinner"></div>
+                    <span>Loading 3D Model...</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta-section">
+        <div class="cta-content flex-column reveal-on-scroll">
+            <h2>Your Safety Starts Here</h2>
+            <p>Join thousands of riders who choose RideSafe for ultimate protection.</p>
+            <a href="#helmets" class="btn btn-primary btn-large">Shop All Gear</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <h2>RIDE<span>SAFE</span></h2>
+                <p>Next-generation riding gear for the safety-conscious enthusiast.</p>
+            </div>
+            <div class="footer-links">
+                <div class="link-column">
+                    <h4>Shop</h4>
+                    <a href="#">Helmets</a>
+                    <a href="#">Gloves</a>
+                    <a href="#">Jackets</a>
+                </div>
+                <div class="link-column">
+                    <h4>Support</h4>
+                    <a href="#">FAQ</a>
+                    <a href="#">Shipping</a>
+                    <a href="#">Returns</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 RideSafe Store. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <!-- Three.js for 360 viewer -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+    
+    <script src="js/main.js"></script>
+    <script src="js/three-viewer.js"></script>
+</body>
+</html>
